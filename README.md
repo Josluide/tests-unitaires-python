@@ -1,4 +1,3 @@
-# tests-unitaires-python
 math_utils.py
 def add(a, b):
     """Retourne la somme de deux nombres."""
